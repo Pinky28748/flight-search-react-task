@@ -1,0 +1,79 @@
+.flight-card {
+  width: 90%;
+  max-width: 1100px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+  transition: .3s;
+}
+
+.flight-card:hover{
+  transform: translateY(-3px);
+}
+
+.flight-left{
+  width:20%;
+}
+
+.flight-left h2{
+  color:#0078ff;
+}
+
+.flight-left span{
+  background:#eef5ff;
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:14px;
+}
+
+.flight-middle{
+  width:50%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.time-section{
+  text-align:center;
+}
+
+.time-section h3{
+  font-size:24px;
+}
+
+.journey{
+  width:180px;
+  text-align:center;
+}
+
+.journey hr{
+  margin:8px 0;
+}
+
+.flight-right{
+  width:20%;
+  text-align:right;
+}
+
+.flight-right h2{
+  color:#009688;
+}
+
+.flight-right button{
+  margin-top:10px;
+  padding:10px 18px;
+  border:none;
+  background:#008cff;
+  color:white;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.flight-right button:hover{
+  background:#006edc;
+}
